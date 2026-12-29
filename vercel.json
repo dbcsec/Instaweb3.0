@@ -3,6 +3,8 @@
   "name": "instaweb-brand",
   "routes": [
     { "src": "/", "dest": "/index.html" },
+    { "src": "/samples", "dest": "/samples.html" },
+    { "src": "/samples/", "dest": "/samples.html" },
     { "src": "/ad-offer", "dest": "/ad-offer.html" },
     { "src": "/dashboard", "dest": "/dashboard.html" },
     { "src": "/find-leads", "dest": "/find-leads.html" },
