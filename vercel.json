@@ -16,6 +16,7 @@
     { "src": "/data", "dest": "/data.html" },
     { "src": "/caller-pro", "dest": "/caller-pro.html" },
     { "src": "/caller", "dest": "/caller.html" },
+    { "src": "/demo/petersheim-plumbing-and-heating-morgantown", "dest": "/data/demos/mass_output/petershiem-plumbing-and-heating-morgantown.html" },
     { "src": "/demo/(.*)", "dest": "/data/demos/mass_output/$1.html" },
     { "src": "/preview", "dest": "/preview.html" },
     { "src": "/partners", "dest": "/agency-partners.html" },
